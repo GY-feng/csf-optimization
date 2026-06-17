@@ -1,0 +1,7 @@
+include README.md
+include LICENSE.txt
+include CMakeLists.txt
+include pyproject.toml
+recursive-include src *.h *.cpp *.cuh *.cu CMakeLists.txt
+recursive-include python/CSF *.py *.i *.cxx
+recursive-include CSFDemo *.cpp *.h *.cfg *.txt CMakeLists.txt
